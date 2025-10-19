@@ -1,0 +1,14 @@
+/home/asp/CSharpAssignment/OldPhonePad/obj/Debug/net8.0/OldPhonePad.GeneratedMSBuildEditorConfig.editorconfig
+/home/asp/CSharpAssignment/OldPhonePad/obj/Debug/net8.0/OldPhonePad.AssemblyInfoInputs.cache
+/home/asp/CSharpAssignment/OldPhonePad/obj/Debug/net8.0/OldPhonePad.AssemblyInfo.cs
+/home/asp/CSharpAssignment/OldPhonePad/obj/Debug/net8.0/OldPhonePad.csproj.CoreCompileInputs.cache
+/home/asp/CSharpAssignment/OldPhonePad/bin/Debug/net8.0/OldPhonePad
+/home/asp/CSharpAssignment/OldPhonePad/bin/Debug/net8.0/OldPhonePad.deps.json
+/home/asp/CSharpAssignment/OldPhonePad/bin/Debug/net8.0/OldPhonePad.runtimeconfig.json
+/home/asp/CSharpAssignment/OldPhonePad/bin/Debug/net8.0/OldPhonePad.dll
+/home/asp/CSharpAssignment/OldPhonePad/bin/Debug/net8.0/OldPhonePad.pdb
+/home/asp/CSharpAssignment/OldPhonePad/obj/Debug/net8.0/OldPhonePad.dll
+/home/asp/CSharpAssignment/OldPhonePad/obj/Debug/net8.0/refint/OldPhonePad.dll
+/home/asp/CSharpAssignment/OldPhonePad/obj/Debug/net8.0/OldPhonePad.pdb
+/home/asp/CSharpAssignment/OldPhonePad/obj/Debug/net8.0/OldPhonePad.genruntimeconfig.cache
+/home/asp/CSharpAssignment/OldPhonePad/obj/Debug/net8.0/ref/OldPhonePad.dll
